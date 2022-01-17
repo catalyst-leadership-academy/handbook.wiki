@@ -1,4 +1,4 @@
-**## The leadership academy handbook - guidelines for technical excellence in a decentralized organization.**
+**The leadership academy handbook - guidelines for technical excellence in a decentralized organization.**
 
 NASA has defined four guiding principles for Technical Excellence:<br>
 - Clearly Documented Policies and Procedures
